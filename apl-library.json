@@ -3,7 +3,7 @@
  "package": "bidsschematools",
  "version": "1.0.0",
  "title": "مكتبة bidsschematools للغة APL",
- "description": "مكتبة bidsschematools للغة APL. كلمات عربية للغة APL تلف حزمة bidsschematools.",
+ "description": "أدوات مخطط BIDS للتصوير العصبي بأسماء عربية: أنواع البروتوكولات ووصف الأطالس.",
  "entry": "bidsschematools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
